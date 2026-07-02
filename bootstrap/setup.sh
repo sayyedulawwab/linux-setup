@@ -48,15 +48,6 @@ do
     fi
 done
 
-echo "==> Installing AUR packages"
-
-mapfile -t aur_packages < <(
-    grep -Ev '^\s*$|^\s*#' \
-    "$REPO_DIR/bootstrap/packages/aur.txt"
-)
-
-paru -S --needed --noconfirm "${aur_packages[@]}"
-
 echo "==> Running NVIDIA setup"
 bash "$REPO_DIR/bootstrap/nvidia.sh"
 
