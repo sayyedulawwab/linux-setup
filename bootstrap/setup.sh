@@ -6,6 +6,15 @@ export TERM=xterm-256color
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
+sudo pacman -Sy reflector --noconfirm
+
+reflector \
+  --country Bangladesh \
+  --protocol https \
+  --latest 20 \
+  --sort rate \
+  --save /etc/pacman.d/mirrorlist
+
 echo "==> Updating system"
 sudo pacman -Syu --noconfirm
 
@@ -64,10 +73,10 @@ echo "==> Applying dotfiles"
 
 cd "$REPO_DIR/dotfiles"
 
-for dir in */
-do
-    stow -R "${dir%/}"
-done
+stow \
+    --target="$HOME" \
+    --restow \
+    *
 
 echo "==> Enabling services"
 

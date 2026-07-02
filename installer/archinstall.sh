@@ -82,7 +82,7 @@ pacman -S --noconfirm --needed reflector
 
 step "Refreshing mirrorlist"
 reflector \
-  --country Bangladesh,Singapore \
+  --country Bangladesh \
   --protocol https \
   --latest 20 \
   --sort rate \
