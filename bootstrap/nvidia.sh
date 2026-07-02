@@ -35,8 +35,7 @@ echo "Add the following modules to /etc/mkinitcpio.conf if desired:"
 echo
 echo "nvidia nvidia_modeset nvidia_uvm nvidia_drm"
 echo
-echo "==> Rebuilding initramfs"
-sudo mkinitcpio -P
+echo "==> Now rebuild initramfs: sudo mkinitcpio -P"
 
 echo "==> NVIDIA setup complete"
 echo

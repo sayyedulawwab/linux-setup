@@ -1,6 +1,7 @@
 hyprland
 hyprlock
 hypridle
+hyprpaper
 waybar
 wofi
 xdg-desktop-portal-hyprland
