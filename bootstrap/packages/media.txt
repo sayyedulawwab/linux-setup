@@ -1,2 +1,3 @@
 vlc
 flameshot
+ffmpeg
