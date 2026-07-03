@@ -1,2 +1,2 @@
-home/.vim/.netrwhist
-home/.vim/plugged
+dotfiles/vim/.vim/plugged
+dotfiles/vim/.vim/.netrwhist

@@ -8,7 +8,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 sudo pacman -Sy reflector --noconfirm
 
-reflector \
+sudo reflector \
   --country Bangladesh \
   --protocol https \
   --latest 20 \
@@ -64,10 +64,12 @@ echo "==> Applying dotfiles"
 
 cd "$REPO_DIR/dotfiles"
 
-stow \
-    --target="$HOME" \
-    --restow \
-    *
+echo "HOME"
+echo "$HOME"
+echo "REPO_DIR"
+echo "$REPO_DIR"
+
+stow --dir="$HOME/linux-setup/dotfiles" --target="$HOME" -S alacritty hypr shell vim walls waybar
 
 echo "==> Enabling services"
 

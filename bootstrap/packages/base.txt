@@ -20,4 +20,3 @@ bluez
 bluez-utils
 blueman
 stow
-nm-applet
