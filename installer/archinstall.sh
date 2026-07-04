@@ -78,6 +78,8 @@ timedatectl set-ntp true
 
 cp ./pacman.conf /etc/pacman.conf
 
+pacman -Sy --noconfirm
+
 pacman -S --noconfirm --needed reflector
 
 step "Refreshing mirrorlist"

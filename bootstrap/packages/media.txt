@@ -1,3 +1,4 @@
 vlc
+vlc-plugins-all
 flameshot
 ffmpeg
