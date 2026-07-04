@@ -20,3 +20,4 @@ bluez
 bluez-utils
 blueman
 stow
+ufw
